@@ -46,7 +46,7 @@
     "prettier": "^3.2.5",
     "prettier-plugin-organize-imports": "^3.2.4",
     "typescript": "^5.2.2",
-    "vite": "^5.1.7"
+    "vite": "^6.4.6"
   },
   "prettier": {
     "trailingComma": "es5",
@@ -63,5 +63,10 @@
   "volta": {
     "node": "20.11.0",
     "yarn": "1.21.1"
+  },
+  "resolutions": {
+    "flat-cache": "4.0.1",
+    "**/@typescript-eslint/typescript-estree/minimatch": "11.0.8",
+    "uuid": "11.1.1"
   }
 }
